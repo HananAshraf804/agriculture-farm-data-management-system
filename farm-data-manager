@@ -1,0 +1,39 @@
+Project Overview
+
+The Farm Management System is a web application that helps farmers and managers store and manage farm data locally. It allows users to maintain crop, livestock, and expense records efficiently using a local server (e.g., XAMPP with MySQL).
+
+Objectives
+
+Maintain digital records of farm activities
+
+Store data securely on a local server
+
+Make data entry and retrieval fast and easy
+
+Improve farm management and productivity
+
+Key Modules
+
+Crop Management – Record details about planting, growth, and harvesting
+
+Livestock Management – Maintain animal records (health, feed, etc.)
+
+Expense Management – Track all financial activities
+
+User Login System – Secure access for farm managers
+
+Reports – Generate summaries and analytics for better decisions
+
+Technology Stack
+
+Frontend: HTML, CSS, JavaScript
+
+Backend: PHP
+
+Database: MySQL (via XAMPP/WAMP)
+
+Local Hosting: Apache server
+
+Expected Output
+
+A complete, user-friendly web system where farm-related data is saved locally and can be viewed, edited, or deleted anytime without internet.
